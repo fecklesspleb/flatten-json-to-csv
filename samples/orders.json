@@ -1,0 +1,8 @@
+[
+  {"orderId": "A-1001", "customer": {"name": "Ada", "country": "UK"},
+   "items": [{"sku": "lamp", "qty": 2, "price": 19.5}, {"sku": "desk", "qty": 1, "price": 289}],
+   "tags": ["gift", "priority"]},
+  {"orderId": "A-1002", "customer": {"name": "Linus", "country": "FI"},
+   "items": [{"sku": "hub", "qty": 1, "price": 57}],
+   "tags": []}
+]
